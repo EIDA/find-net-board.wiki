@@ -19,6 +19,8 @@ For each network start the test:
 
 ###  Get datacite metadata for the DOI
 
+Check if the landing page works
+
 Check if data is open, if it has a licence
 
 ### Pass a FUJ-I test for the DOI (optional)
