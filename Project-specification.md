@@ -61,3 +61,8 @@ Interesting tools for this:
   - for a network
     - show the full report
 
+# Other requirements
+
+## High test coverage 
+
+Let's try to enhance the code quality and aim at 90% of code coverage
