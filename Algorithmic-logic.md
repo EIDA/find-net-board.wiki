@@ -18,4 +18,6 @@ For each fdsn network stored:
 For each StationXML network which was not linked in the above step:
     find if it exists in routing registry (if it exists multiple times then get record with greatest priority)
     make a new record in consistency table
+For each network in eida routing which was not linked before:
+    make a new record in consistency table
 ```
