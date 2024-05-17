@@ -12,12 +12,16 @@ Get and store eida routing registry from https://www.orfeus-eu.org/eidaws/routin
 Running tests:
 ```
 For each fdsn network stored:
-    find if it exists in routing registry (if it exists multiple times then get record with greatest priority)
+    find if it exists in routing registry (if it exists multiple times then get record for each of them and carry the tests for each of them)
+       by comparing network name  and dates (routing dates shoud be inside the fdsn dates) fdsn_start < routing_end AND fdsn_end > routing_start
     try to link with StationXML networks
+       network names match AND routing_start <= stationxml_end AND routing_end >= stationxml_start
     make a new record in consistency table and check consistency of information
+
 For each StationXML network which was not linked in the above step:
-    find if it exists in routing registry (if it exists multiple times then get record with greatest priority)
+    find if it exists in routing registry the same way (if it exists multiple times then get each of them)
     make a new record in consistency table
+
 For each network in eida routing which was not linked before:
     make a new record in consistency table
 ```
